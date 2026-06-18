@@ -18,19 +18,18 @@ h1, h2, h3, h4, .logo-text h1, .footer-logo-text h3 {
     letter-spacing: -0.02em;
 }
 
+.playful-font {
+    font-family: 'Pacifico', cursive;
+    font-weight: 400;
+    color: #C6A15B;
+}
+
 .container {
     max-width: 1280px;
     margin: 0 auto;
     padding: 0 40px;
-     border-radius: 12px 12px 0 0;
 }
-.section-light {
-    background-color: #0B0D0F;
-    border-radius: 40px 40px 0 0;
-    margin-top: -30px;
-    position: relative;
-    z-index: 2;
-}
+
 /* ================= STICKY NAVIGATION ================= */
 .sticky-nav {
     position: sticky;
@@ -50,6 +49,13 @@ h1, h2, h3, h4, .logo-text h1, .footer-logo-text h3 {
 .logo-area {
     display: flex;
     align-items: center;
+    gap: 16px;
+}
+
+.logo-img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
 }
 
 .logo-text h1 {
@@ -58,7 +64,16 @@ h1, h2, h3, h4, .logo-text h1, .footer-logo-text h3 {
     color: #C6A15B;
     letter-spacing: 1px;
     margin: 0;
-    line-height: 1.3;
+    line-height: 1.2;
+}
+
+.nav-tagline {
+    display: block;
+    font-size: 0.55rem;
+    letter-spacing: 2px;
+    color: #A7A29A;
+    text-transform: uppercase;
+    margin-top: -2px;
 }
 
 .nav-links {
@@ -91,29 +106,48 @@ h1, h2, h3, h4, .logo-text h1, .footer-logo-text h3 {
 /* ================= HERO SECTION ================= */
 .hero {
     position: relative;
-    min-height: 95vh;
+    min-height: 85vh;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    overflow: hidden;
-    background: #050505;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
-.hero-glow {
+.hero-home {
+    background-image: linear-gradient(rgba(5, 5, 5, 0.7), rgba(5, 5, 5, 0.8)), url('images/hero-contact.jpg');
+}
+
+.hero-about {
+    background-image: linear-gradient(rgba(5, 5, 5, 0.7), rgba(5, 5, 5, 0.8)), url('images/hero-about.jpg');
+}
+
+.hero-membership {
+    background-image: linear-gradient(rgba(5, 5, 5, 0.7), rgba(5, 5, 5, 0.8)), url('images/hero-membership.jpg');
+}
+
+.hero-blog {
+    background-image: linear-gradient(rgba(5, 5, 5, 0.7), rgba(5, 5, 5, 0.8)), url('images/hero-blog.jpg');
+}
+
+.hero-contact {
+    background-image: linear-gradient(rgba(5, 5, 5, 0.7), rgba(5, 5, 5, 0.8)), url('images/hero-home.jpg');
+}
+
+.hero-overlay {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    background: radial-gradient(ellipse at 50% 25%, 
-        rgba(198, 161, 91, 0.8) 0%,
-        rgba(198, 161, 91, 0.4) 20%,
-        rgba(198, 161, 91, 0.15) 45%,
-        transparent 80%);
-    filter: blur(150px);
     pointer-events: none;
     z-index: 0;
+    background: radial-gradient(ellipse at 50% 25%, 
+        rgba(198, 161, 91, 0.15) 0%,
+        rgba(198, 161, 91, 0.05) 40%,
+        transparent 80%);
 }
 
 .hero-content {
@@ -121,19 +155,19 @@ h1, h2, h3, h4, .logo-text h1, .footer-logo-text h3 {
     z-index: 2;
     max-width: 900px;
     margin: 0 auto;
+    text-align: center;
 }
 
 .hero h1 {
     font-size: 4rem;
     font-weight: 600;
-    color: #D4B87A; 
+    color: #F4EFE7;
     margin-bottom: 24px;
     line-height: 1.2;
-    text-shadow: 0 0 30px rgba(198, 161, 91, 0.4);
 }
 
 .hero-subtitle {
-    font-size: 1.1rem;
+    font-size: 1rem;
     color: #D1C9BF;
     margin-bottom: 40px;
     line-height: 1.8;
@@ -141,115 +175,6 @@ h1, h2, h3, h4, .logo-text h1, .footer-logo-text h3 {
     margin-left: auto;
     margin-right: auto;
     text-align: center;
-}
-
-
-/* ================= HOME PAGE PARTICLES ================= */
-.hero-home::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><circle cx="150" cy="200" r="3" fill="%23C6A15B" opacity="0.9"/><circle cx="350" cy="120" r="5" fill="%23C6A15B" opacity="0.7"/><circle cx="550" cy="180" r="4" fill="%23C6A15B" opacity="0.8"/><circle cx="750" cy="140" r="2.5" fill="%23C6A15B" opacity="0.9"/><circle cx="880" cy="250" r="3" fill="%23C6A15B" opacity="0.9"/><circle cx="250" cy="350" r="2" fill="%23C6A15B" opacity="0.7"/><circle cx="450" cy="300" r="3.5" fill="%23C6A15B" opacity="0.8"/><circle cx="650" cy="380" r="2" fill="%23C6A15B" opacity="0.6"/><circle cx="820" cy="420" r="4" fill="%23C6A15B" opacity="0.9"/><circle cx="100" cy="500" r="2.5" fill="%23C6A15B" opacity="0.7"/><circle cx="300" cy="480" r="3" fill="%23C6A15B" opacity="0.8"/><circle cx="520" cy="550" r="2" fill="%23C6A15B" opacity="0.6"/><circle cx="700" cy="520" r="3.5" fill="%23C6A15B" opacity="0.9"/><circle cx="900" cy="600" r="2" fill="%23C6A15B" opacity="0.7"/><circle cx="200" cy="650" r="3" fill="%23C6A15B" opacity="0.8"/><circle cx="420" cy="700" r="2.5" fill="%23C6A15B" opacity="0.6"/><circle cx="600" cy="680" r="4" fill="%23C6A15B" opacity="0.9"/><circle cx="800" cy="750" r="2" fill="%23C6A15B" opacity="0.7"/><circle cx="350" cy="820" r="3" fill="%23C6A15B" opacity="0.8"/><circle cx="550" cy="850" r="2.5" fill="%23C6A15B" opacity="0.6"/></svg>');
-    background-repeat: repeat;
-    background-size: 350px 350px;
-    pointer-events: none;
-    z-index: 1;
-    opacity: 0.35;
-    animation: floatParticles 25s linear infinite;
-}
-
-/* ================= ABOUT PAGE PARTICLES ================= */
-.hero-about::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><circle cx="200" cy="250" r="4" fill="%23D4B87A" opacity="0.8"/><circle cx="500" cy="180" r="3" fill="%23C6A15B" opacity="0.7"/><circle cx="800" cy="300" r="5" fill="%23D4B87A" opacity="0.8"/><circle cx="350" cy="450" r="3" fill="%23C6A15B" opacity="0.7"/><circle cx="650" cy="550" r="4" fill="%23D4B87A" opacity="0.8"/><circle cx="150" cy="600" r="3" fill="%23C6A15B" opacity="0.7"/><circle cx="450" cy="700" r="5" fill="%23D4B87A" opacity="0.8"/><circle cx="750" cy="800" r="3" fill="%23C6A15B" opacity="0.7"/><circle cx="300" cy="850" r="4" fill="%23D4B87A" opacity="0.8"/><circle cx="600" cy="900" r="3" fill="%23C6A15B" opacity="0.7"/></svg>');
-    background-repeat: repeat;
-    background-size: 400px 400px;
-    pointer-events: none;
-    z-index: 1;
-    opacity: 0.3;
-    animation: floatParticlesSlow 30s linear infinite;
-}
-
-/* ================= MEMBERSHIP PAGE PARTICLES - REDUCED SIZE ================= */
-.hero-membership::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><circle cx="150" cy="200" r="3" fill="%23C6A15B" opacity="0.9"/><circle cx="400" cy="150" r="5" fill="%23D4B87A" opacity="0.8"/><circle cx="650" cy="250" r="5" fill="%23C6A15B" opacity="0.9"/><circle cx="850" cy="300" r="4" fill="%23D4B87A" opacity="0.8"/><circle cx="300" cy="450" r="3" fill="%23C6A15B" opacity="0.9"/><circle cx="550" cy="400" r="4" fill="%23D4B87A" opacity="0.8"/><circle cx="750" cy="550" r="5" fill="%23C6A15B" opacity="0.9"/><circle cx="200" cy="600" r="4" fill="%23D4B87A" opacity="0.8"/><circle cx="500" cy="700" r="6" fill="%23C6A15B" opacity="0.9"/><circle cx="700" cy="800" r="4" fill="%23D4B87A" opacity="0.7"/><circle cx="350" cy="350" r="5" fill="%23C6A15B" opacity="0.8"/><circle cx="600" cy="650" r="3" fill="%23D4B87A" opacity="0.9"/></svg>');
-    background-repeat: repeat;
-    background-size: 400px 400px;
-    pointer-events: none;
-    z-index: 1;
-    opacity: 0.35;
-    animation: floatParticles 25s linear infinite;
-}
-
-/* ================= BLOG PAGE PARTICLES ================= */
-.hero-blog::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><circle cx="200" cy="150" r="4" fill="%23C6A15B" opacity="0.7"/><circle cx="500" cy="250" r="5" fill="%23D4B87A" opacity="0.6"/><circle cx="800" cy="180" r="5" fill="%23C6A15B" opacity="0.7"/><circle cx="300" cy="400" r="5" fill="%23D4B87A" opacity="0.9"/><circle cx="650" cy="350" r="4" fill="%23C6A15B" opacity="0.7"/><circle cx="150" cy="550" r="5" fill="%23D4B87A" opacity="0.6"/><circle cx="450" cy="500" r="4" fill="%23C6A15B" opacity="0.7"/><circle cx="750" cy="650" r="5" fill="%23D4B87A" opacity="0.9"/><circle cx="350" cy="700" r="4" fill="%23C6A15B" opacity="0.7"/><circle cx="600" cy="800" r="5" fill="%23D4B87A" opacity="0.6"/><circle cx="850" cy="750" r="5" fill="%23C6A15B" opacity="0.7"/></svg>');
-    background-repeat: repeat;
-    background-size: 350px 350px;
-    pointer-events: none;
-    z-index: 1;
-    opacity: 0.25;
-    animation: floatParticlesSlow 30s linear infinite;
-}
-
-/* ================= CONTACT PAGE PARTICLES ================= */
-.hero-contact::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><circle cx="150" cy="200" r="4" fill="%23C6A15B" opacity="0.8"/><circle cx="400" cy="150" r="5" fill="%23D4B87A" opacity="0.8"/><circle cx="650" cy="250" r="1.5" fill="%23C6A15B" opacity="0.5"/><circle cx="850" cy="300" r="4" fill="%23D4B87A" opacity="0.8"/><circle cx="250" cy="450" r="5" fill="%23C6A15B" opacity="0.8"/><circle cx="550" cy="400" r="4" fill="%23D4B87A" opacity="0.7"/><circle cx="750" cy="550" r="5" fill="%23C6A15B" opacity="0.8"/><circle cx="200" cy="600" r="5" fill="%23D4B87A" opacity="0.7"/><circle cx="500" cy="700" r="6" fill="%23C6A15B" opacity="0.8"/><circle cx="700" cy="800" r="6" fill="%23D4B87A" opacity="0.4"/><circle cx="350" cy="850" r="4" fill="%23C6A15B" opacity="0.8"/><circle cx="600" cy="900" r="4" fill="%23D4B87A" opacity="0.8"/></svg>');
-    background-repeat: repeat;
-    background-size: 300px 300px;
-    pointer-events: none;
-    z-index: 1;
-    opacity: 0.2;
-    animation: subtlePulse 8s ease-in-out infinite;
-}
-
-/* ================= ANIMATIONS ================= */
-@keyframes floatParticles {
-    0% { transform: translateY(0) translateX(0); }
-    50% { transform: translateY(-40px) translateX(15px); }
-    100% { transform: translateY(-80px) translateX(30px); }
-}
-
-@keyframes floatParticlesSlow {
-    0% { transform: translateY(0) translateX(0); }
-    100% { transform: translateY(-60px) translateX(20px); }
-}
-
-@keyframes floatParticlesBold {
-    0% { transform: translateY(0) translateX(0); }
-    50% { transform: translateY(-30px) translateX(10px); }
-    100% { transform: translateY(-60px) translateX(20px); }
-}
-
-@keyframes subtlePulse {
-    0%, 100% { opacity: 0.15; }
-    50% { opacity: 0.25; }
 }
 
 /* ================= BUTTONS ================= */
@@ -295,13 +220,12 @@ section {
     border-bottom: 1px solid rgba(198, 161, 91, 0.08);
 }
 
-/* HEADINGS - LEFT ALIGNED */
 h2 {
     font-size: 2.2rem;
     font-weight: 600;
     color: #C6A15B;
     margin-bottom: 32px;
-    text-align: left;
+    text-align: center;
     letter-spacing: -0.01em;
 }
 
@@ -310,17 +234,18 @@ h2 {
     color: #A7A29A;
     margin-bottom: 48px;
     max-width: 700px;
-    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
     line-height: 1.7;
 }
 
-/* TEXT BLOCK - LEFT ALIGNED */
-.text-block {
-    max-width: 800px;
-    margin: 0;
+.text-block-left {
+    max-width: 900px;
+    margin: 0 auto;
 }
 
-.text-block p {
+.text-block-left p {
     font-size: 1rem;
     color: #D1C9BF;
     line-height: 1.8;
@@ -328,7 +253,7 @@ h2 {
     text-align: left;
 }
 
-.text-block p:last-child {
+.text-block-left p:last-child {
     margin-bottom: 0;
 }
 
@@ -354,6 +279,36 @@ h2 {
     transition: all 0.3s ease;
     text-align: center;
     cursor: pointer;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.card i {
+    font-size: 2rem;
+    color: #C6A15B;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 16px;
+    color: #F4EFE7;
+    text-align: center;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #D1C9BF;
+    line-height: 1.7;
+    text-align: center;
 }
 
 .card:hover {
@@ -362,23 +317,46 @@ h2 {
     box-shadow: 0 10px 30px rgba(198, 161, 91, 0.1);
 }
 
-.card i {
-    font-size: 2rem;
-    color: #C6A15B;
-    margin-bottom: 20px;
+.card-gym {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('images/card-gym.jpg');
+    background-size: cover;
+    background-position: center;
 }
 
-.card h3 {
-    font-size: 1.3rem;
-    font-weight: 500;
-    margin-bottom: 16px;
-    color: #F4EFE7;
+.card-fitness {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('images/card-fitness.jpg');
+    background-size: cover;
+    background-position: center;
 }
 
-.card p {
-    font-size: 0.9rem;
-    color: #A7A29A;
-    line-height: 1.7;
+.card-yoga {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('images/card-yoga.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.card-nutrition {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('images/card-nutrition.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* ================= DIFFERENCE SECTION ================= */
+.difference-grid .card {
+    text-align: center;
+    min-height: 280px;
+}
+
+.difference-grid .card i {
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+.difference-grid .card h3 {
+    text-align: center;
+}
+
+.difference-grid .card p {
     text-align: center;
 }
 
@@ -438,7 +416,7 @@ h2 {
     font-size: 1.5rem;
     margin-bottom: 24px;
     color: #C6A15B;
-    text-align: left;
+    text-align: center;
 }
 
 .addons-box p {
@@ -527,7 +505,7 @@ h2 {
 }
 
 .membership-note {
-    max-width: 800px;
+    max-width: 900px;
     margin: 40px auto 0;
     padding-top: 32px;
     border-top: 1px solid rgba(198, 161, 91, 0.1);
@@ -779,15 +757,18 @@ footer {
 }
 
 .footer-grid {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr;
-    gap: 60px;
+    display: flex;
+    justify-content: space-between;  /* Pushes brand left and links right */
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
     margin-bottom: 40px;
 }
 
+/* Brand Column - LEFT */
 .footer-brand {
-    display: flex;
-    flex-direction: column;
+    flex: 1;
+    max-width: 500px;
 }
 
 .footer-logo-text h3 {
@@ -799,7 +780,7 @@ footer {
     line-height: 1.3;
 }
 
-.footer-logo-text .tagline {
+.footer-tagline {
     font-size: 0.6rem;
     letter-spacing: 2px;
     color: #A7A29A;
@@ -816,21 +797,17 @@ footer {
     text-align: left;
 }
 
-.footer-links h4, .footer-social-col h4 {
-    font-size: 0.8rem;
-    font-weight: 600;
-    color: #F4EFE7;
-    letter-spacing: 1px;
-    margin-bottom: 20px;
-    text-transform: uppercase;
+/* Quick Links - RIGHT */
+.footer-links {
+    flex-shrink: 0;
 }
 
 .footer-links ul {
     list-style: none;
-}
-
-.footer-links li {
-    margin-bottom: 12px;
+    display: flex;
+    gap: 32px;
+    padding: 0;
+    margin: 0;
 }
 
 .footer-links a {
@@ -844,22 +821,24 @@ footer {
     color: #C6A15B;
 }
 
-.social-icons-footer {
+/* Social Icons - Add if needed */
+.footer-social {
     display: flex;
     gap: 20px;
 }
 
-.social-icons-footer a {
+.footer-social a {
     color: #A7A29A;
     font-size: 1.2rem;
     transition: all 0.2s;
 }
 
-.social-icons-footer a:hover {
+.footer-social a:hover {
     color: #C6A15B;
     transform: translateY(-2px);
 }
 
+/* Copyright */
 .footer-copyright {
     text-align: center;
     padding-top: 30px;
@@ -867,7 +846,6 @@ footer {
     font-size: 0.7rem;
     color: #4A4843;
 }
-
 /* ================= RESPONSIVE ================= */
 @media (max-width: 1000px) {
     .card-grid, .card-grid-4, .difference-row-top {
@@ -968,13 +946,5 @@ footer {
         flex-direction: column;
         align-items: center;
         text-align: center;
-    }
-    
-    .hero-home::before,
-    .hero-about::before,
-    .hero-membership::before,
-    .hero-blog::before,
-    .hero-contact::before {
-        animation: none;
     }
 }
