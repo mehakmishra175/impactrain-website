@@ -136,6 +136,58 @@ h1, h2, h3, h4, .logo-text h1, .footer-logo-text h3 {
     background-image: linear-gradient(rgba(5, 5, 5, 0.7), rgba(5, 5, 5, 0.8)), url('images/hero-home.jpg');
 }
 
+/* ================= THE CLUB CODE CARDS ================= */
+.card-limited {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('images/card-limited.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #3D0E1A;
+    transition: all 0.3s ease;
+}
+
+.card-powered {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('images/card-powered.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #3D0E1A;
+    transition: all 0.3s ease;
+}
+
+.card-culture {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('images/card-culture.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 1px solid #3D0E1A;
+    transition: all 0.3s ease;
+}
+/* Card content - make text readable */
+.card-content {
+    position: relative;
+    z-index: 2;
+}
+
+.card i {
+    font-size: 2rem;
+    color: #C6A15B;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 16px;
+    color: #F4EFE7;
+    text-align: center;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #D1C9BF;
+    line-height: 1.7;
+    text-align: center;
+}
+
 .hero-overlay {
     position: absolute;
     top: 0;
@@ -250,7 +302,7 @@ h2 {
     color: #D1C9BF;
     line-height: 1.8;
     margin-bottom: 20px;
-    text-align: left;
+    text-align: justify;
 }
 
 .text-block-left p:last-child {
@@ -265,15 +317,14 @@ h2 {
     margin-top: 48px;
 }
 
-.card-grid-4 {
+.card-grid-3 {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 32px;
     margin-top: 48px;
 }
 
 .card {
-    background: #171A1D;
     padding: 40px 32px;
     border: 1px solid #3D0E1A;
     transition: all 0.3s ease;
@@ -340,6 +391,17 @@ h2 {
     background-size: cover;
     background-position: center;
 }
+.card-cafe {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('images/card-cafe.jpg');
+     background-size: cover;
+    background-position: center;
+}
+
+.card-support {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url('images/card-support.jpg');
+     background-size: cover;
+    background-position: center;
+}
 
 /* ================= DIFFERENCE SECTION ================= */
 .difference-grid .card {
@@ -401,35 +463,9 @@ h2 {
 .mission-card p, .vision-card p {
     color: #D1C9BF;
     line-height: 1.8;
-    text-align: left;
+    text-align: justify;
 }
 
-/* ================= ADD-ONS ================= */
-.addons-box {
-    background: #171A1D;
-    padding: 48px;
-    margin-top: 48px;
-    border: 1px solid #3D0E1A;
-}
-
-.addons-box h3 {
-    font-size: 1.5rem;
-    margin-bottom: 24px;
-    color: #C6A15B;
-    text-align: center;
-}
-
-.addons-box p {
-    margin-top: 20px;
-    color: #A7A29A;
-    line-height: 1.8;
-    text-align: left;
-}
-
-.addons-box i {
-    color: #C6A15B;
-    margin-right: 8px;
-}
 
 /* ================= CTA ================= */
 .cta {
